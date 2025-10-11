@@ -1,10 +1,10 @@
-import { Bell } from "lucide-react";
 import { ReminderCard } from "@/components/ReminderCard";
 import { reminders } from "@/data/reminders";
+import BottomNav from "@/components/BottomNav";
 
 const Index = () => {
   return (
-    <div className="min-h-screen bg-background flex flex-col">
+    <div className="min-h-screen bg-background flex flex-col pb-20">
       <main className="flex-1 flex items-center justify-center p-6">
         <div className="w-full max-w-md space-y-8">
           <header className="text-center space-y-2">
@@ -29,14 +29,7 @@ const Index = () => {
         </div>
       </main>
 
-      <footer className="pb-8 px-6">
-        <div className="max-w-md mx-auto">
-          <button className="w-full flex items-center justify-center gap-2 py-3 text-sm font-medium text-foreground hover:text-muted-foreground transition-colors">
-            <Bell className="w-4 h-4" />
-            Reminders
-          </button>
-        </div>
-      </footer>
+      <BottomNav />
     </div>
   );
 };
